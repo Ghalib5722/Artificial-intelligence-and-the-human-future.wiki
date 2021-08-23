@@ -1,0 +1,1 @@
+This project talks about the importance of artificial intelligence in our daily lives, and human life in general
